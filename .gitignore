@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific outputs and local artifacts
+output*.mp3
+*.tmp
+chunks/
+*_chunks/
+proverka_test.mp3
+.coverage
+coverage.xml
+htmlcov/
